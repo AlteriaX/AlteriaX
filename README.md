@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">✨ Creating questionable stuff since 2018<br>📚 I'm currently learning React and Ruby on Rails<br>🎯 Goals: Getting better at coding<br>🎲 Fun fact: Nothing, just a bland person who loves playing games and watching anime</p>
+<p data-importer="text" align="left">✨ Creating questionable stuff since 2018<br>📚 Currently learning whatever interests me<br>🎯 Goals: Getting better at coding<br>🎲 Fun fact: Nothing, just a bland person who loves playing games and watching anime</p>
 
 ###
 
@@ -22,8 +22,6 @@
   <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
   <img width="12" />
